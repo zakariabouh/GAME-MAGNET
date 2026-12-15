@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#040711" />
+  <defs>
+    <linearGradient id="magRing" x1="8" y1="32" x2="56" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+    <linearGradient id="magCore" x1="20" y1="20" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="23" stroke="url(#magRing)" stroke-width="2" stroke-opacity="0.45" />
+  <circle cx="32" cy="32" r="16" stroke="url(#magRing)" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="7.5" fill="url(#magCore)" />
+  <circle cx="15" cy="21" r="2.2" fill="#38BDF8" />
+  <circle cx="49" cy="43" r="2.2" fill="#F43F5E" />
+</svg>

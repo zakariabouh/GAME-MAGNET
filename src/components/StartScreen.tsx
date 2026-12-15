@@ -15,6 +15,7 @@ export function StartScreen({
   onToggleMute,
 }: StartScreenProps) {
   const [showHowToPlay, setShowHowToPlay] = useState(false);
+  const [iconError, setIconError] = useState(false);
 
   return (
     <div className="fixed inset-0 z-20 flex flex-col justify-between bg-[#040711]/45 p-5 backdrop-blur-[2px] sm:p-8">
@@ -36,6 +37,24 @@ export function StartScreen({
 
       {/* Center Hero Title & Primary Actions */}
       <div className="mx-auto flex w-full max-w-xl flex-col items-center text-center">
+        <div className="mb-5 flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl border border-slate-700/70 bg-slate-950 shadow-[0_0_28px_rgba(56,189,248,0.18)] sm:h-24 sm:w-24">
+          {!iconError ? (
+            <img
+              src="/src/assets/images/the_magnet_icon_1797374822861.jpg"
+              alt="THE MAGNET game icon"
+              referrerPolicy="no-referrer"
+              onError={() => setIconError(true)}
+              className="h-full w-full object-cover"
+            />
+          ) : (
+            <svg viewBox="0 0 64 64" className="h-12 w-12" fill="none" aria-hidden="true">
+              <circle cx="32" cy="32" r="22" stroke="#38BDF8" strokeWidth="2.5" strokeOpacity="0.5" />
+              <circle cx="32" cy="32" r="14" stroke="#F43F5E" strokeWidth="2.5" />
+              <circle cx="32" cy="32" r="6" fill="#E0F2FE" />
+            </svg>
+          )}
+        </div>
+
         <h1 className="font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">
           THE MAGNET
         </h1>
