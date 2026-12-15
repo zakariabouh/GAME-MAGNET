@@ -1,0 +1,6 @@
+{
+  "name": "THE MAGNET",
+  "description": "Attract energy. Repel danger. Survive as long as you can in a minimalist neon arcade physics game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
